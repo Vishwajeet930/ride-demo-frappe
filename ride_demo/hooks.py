@@ -242,3 +242,22 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+fixtures = [
+    {
+        "dt": "DocType",
+        "filters": [
+            ["name", "in", [
+                "Ride Booking",
+                "Ride Add On",
+                "Vehicle Ride"
+            ]]
+        ]
+    },
+    {
+        "dt": "Server Script",
+        "filters": [
+            ["name", "=", "Ride Booking Calculation"]
+        ]
+    }
+]
